@@ -1,0 +1,307 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>XAU/USD GOLD TRADES FREE 100% | MR ROY FOREX</title>
+<style>
+  @import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;600;800;900&display=swap');
+
+  * { margin: 0; padding: 0; box-sizing: border-box; font-family: 'Inter', sans-serif; }
+  
+  body { 
+    background: #0b111a; 
+    color: #e2e8f0; 
+    min-height: 100vh;
+    background-image: 
+      radial-gradient(circle at 15% 20%, rgba(255, 215, 0, 0.08) 0%, transparent 40%),
+      radial-gradient(circle at 85% 80%, rgba(0, 255, 150, 0.05) 0%, transparent 40%);
+  }
+
+  .container {
+    max-width: 580px;
+    margin: 0 auto;
+    padding: 20px 15px 50px;
+  }
+
+  /* TOP HEADER */
+  .top-bar {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 8px;
+    font-size: 11px;
+    font-weight: 800;
+    color: #00ff9d;
+    text-transform: uppercase;
+    letter-spacing: 1.5px;
+    margin-bottom: 20px;
+  }
+  .live-dot {
+    width: 8px; height: 8px;
+    background: #00ff9d;
+    border-radius: 50%;
+    box-shadow: 0 0 10px #00ff9d;
+    animation: pulse 1.5s infinite;
+  }
+  @keyframes pulse { 0%,100%{opacity:1} 50%{opacity:0.3} }
+
+  /* MAIN TITLE */
+  h1 {
+    text-align: center;
+    font-size: 28px;
+    font-weight: 900;
+    line-height: 1.25;
+    margin-bottom: 6px;
+    text-transform: uppercase;
+  }
+  h1 .gold { color: #ffd700; text-shadow: 0 0 20px rgba(255,215,0,0.3); }
+  h1 .white { color: #fff; }
+  
+  .sub-title {
+    text-align: center;
+    font-size: 13px;
+    color: #94a3b8;
+    margin-bottom: 25px;
+    font-weight: 600;
+    letter-spacing: 0.5px;
+    text-transform: uppercase;
+  }
+
+  /* PHOTO CARD */
+  .photo-card {
+    position: relative;
+    border-radius: 18px;
+    overflow: hidden;
+    border: 1px solid rgba(255,215,0,0.2);
+    box-shadow: 0 15px 40px rgba(0,0,0,0.6);
+    margin-bottom: 20px;
+    background: #111;
+  }
+  .photo-card img {
+    width: 100%;
+    display: block;
+    object-fit: cover;
+  }
+  .photo-overlay {
+    position: absolute;
+    inset: 0;
+    background: linear-gradient(to top, rgba(11,17,26,0.95) 0%, rgba(11,17,26,0) 40%);
+    display: flex;
+    align-items: flex-end;
+    padding: 20px;
+  }
+  .photo-overlay span {
+    font-size: 12px;
+    font-weight: 800;
+    color: #fff;
+    background: rgba(255,215,0,0.15);
+    border: 1px solid #ffd700;
+    padding: 5px 12px;
+    border-radius: 50px;
+    backdrop-filter: blur(5px);
+  }
+
+  /* LIVE TICKER */
+  .ticker-wrap {
+    background: rgba(0,0,0,0.5);
+    border: 1px solid rgba(255,255,255,0.08);
+    border-radius: 12px;
+    padding: 12px 15px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 20px;
+    overflow: hidden;
+  }
+  .ticker-label {
+    font-size: 10px;
+    font-weight: 800;
+    color: #64748b;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+  }
+  .ticker-price {
+    font-size: 18px;
+    font-weight: 900;
+    color: #00ff9d;
+    font-variant-numeric: tabular-nums;
+  }
+  .ticker-change {
+    font-size: 12px;
+    font-weight: 800;
+    color: #00ff9d;
+    background: rgba(0,255,157,0.1);
+    padding: 3px 8px;
+    border-radius: 6px;
+  }
+
+  /* FEATURES GRID */
+  .features {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 10px;
+    margin-bottom: 25px;
+  }
+  .feature-box {
+    background: rgba(255,255,255,0.03);
+    border: 1px solid rgba(255,255,255,0.08);
+    border-radius: 12px;
+    padding: 14px 12px;
+    display: flex;
+    align-items: center;
+    gap: 10px;
+  }
+  .feature-box .ico { font-size: 20px; }
+  .feature-box .txt { font-size: 11px; font-weight: 700; color: #cbd5e1; line-height: 1.3; }
+
+  /* JOIN BUTTON */
+  .join-btn {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 10px;
+    width: 100%;
+    background: linear-gradient(135deg, #ffd700 0%, #ffaa00 100%);
+    color: #000;
+    font-size: 18px;
+    font-weight: 900;
+    padding: 18px;
+    border-radius: 14px;
+    text-decoration: none;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+    box-shadow: 0 8px 25px rgba(255, 170, 0, 0.4), inset 0 1px 0 rgba(255,255,255,0.5);
+    transition: all 0.2s ease;
+    margin-bottom: 15px;
+    position: relative;
+    overflow: hidden;
+  }
+  .join-btn::after {
+    content: '';
+    position: absolute;
+    top: 0; left: -100%;
+    width: 100%; height: 100%;
+    background: linear-gradient(90deg, transparent, rgba(255,255,255,0.4), transparent);
+    animation: shine 3s infinite;
+  }
+  @keyframes shine { 0% { left: -100%; } 20% { left: 100%; } 100% { left: 100%; } }
+
+  .join-btn:active { transform: scale(0.98); }
+  
+  .btn-pulse {
+    animation: btnGlow 2s infinite;
+  }
+  @keyframes btnGlow {
+    0%, 100% { box-shadow: 0 8px 25px rgba(255, 170, 0, 0.4), inset 0 1px 0 rgba(255,255,255,0.5); }
+    50% { box-shadow: 0 8px 35px rgba(255, 170, 0, 0.7), inset 0 1px 0 rgba(255,255,255,0.5); }
+  }
+
+  /* MIDDLE BUTTON TEXT */
+  .btn-tagline {
+    text-align: center;
+    font-size: 11px;
+    color: #94a3b8;
+    font-weight: 600;
+    margin-bottom: 25px;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+  }
+
+  /* FOOTER */
+  footer {
+    text-align: center;
+    padding: 20px 10px 0;
+    font-size: 10px;
+    color: #475569;
+    line-height: 1.6;
+    border-top: 1px solid rgba(255,255,255,0.05);
+    margin-top: 10px;
+  }
+</style>
+</head>
+<body>
+
+<div class="container">
+
+  <!-- TOP LIVE BAR -->
+  <div class="top-bar">
+    <span class="live-dot"></span> LIVE MARKET • XAU/USD
+  </div>
+
+  <!-- MAIN TITLE -->
+  <h1>
+    <span class="white">XAU/USD GOLD TRADES</span><br>
+    <span class="gold">FREE 100%</span><br>
+    <span class="white" style="font-size:20px;">TRADE LIKE PRO</span>
+  </h1>
+  <p class="sub-title">India's Most Trusted Forex Channel</p>
+
+  <!-- PHOTO CARD -->
+  <div class="photo-card">
+    <img src="mrroy.jpg" alt="MR ROY Forex Trader">
+    <div class="photo-overlay">
+      <span>👑 MR ROY — Official Channel</span>
+    </div>
+  </div>
+
+  <!-- LIVE TICKER -->
+  <div class="ticker-wrap">
+    <div class="ticker-label">XAU/USD Price</div>
+    <div class="ticker-price">2,438.50</div>
+    <div class="ticker-change">▲ +1.24%</div>
+  </div>
+
+  <!-- JOIN BUTTON 1 -->
+  <a class="join-btn btn-pulse" href="https://t.me/+k_IPXAigk-0zZjQ1" target="_blank" rel="noopener">
+    🚀 JOIN NOW — FREE ACCESS
+  </a>
+  <p class="btn-tagline">✅ 100% Free • Instant Join • No Hidden Charges</p>
+
+  <!-- FEATURES -->
+  <div class="features">
+    <div class="feature-box">
+      <span class="ico">📈</span>
+      <span class="txt">Daily Gold Signals</span>
+    </div>
+    <div class="feature-box">
+      <span class="ico">🎯</span>
+      <span class="txt">Copy My Trades</span>
+    </div>
+    <div class="feature-box">
+      <span class="ico">📊</span>
+      <span class="txt">Live Market Analysis</span>
+    </div>
+    <div class="feature-box">
+      <span class="ico">💬</span>
+      <span class="txt">24/7 Expert Support</span>
+    </div>
+  </div>
+
+  <!-- JOIN BUTTON 2 (MIDDLE) -->
+  <a class="join-btn" href="https://t.me/+k_IPXAigk-0zZjQ1" target="_blank" rel="noopener">
+    🔥 START COPYING TRADES
+  </a>
+
+  <!-- EXTRA CONTENT TO PUSH MIDDLE BUTTON DOWN -->
+  <div style="background: rgba(255,255,255,0.02); border: 1px dashed rgba(255,255,255,0.1); border-radius: 12px; padding: 15px; text-align: center; margin-bottom: 25px;">
+    <p style="font-size: 12px; color: #94a3b8; line-height: 1.6;">
+      Over <b style="color:#ffd700;">4,900+ traders</b> already joined MR ROY.<br>
+      Apna spot book karo before it's too late! ⏳
+    </p>
+  </div>
+
+  <!-- JOIN BUTTON 3 (BOTTOM) -->
+  <a class="join-btn btn-pulse" href="https://t.me/+k_IPXAigk-0zZjQ1" target="_blank" rel="noopener">
+    💎 JOIN TELEGRAM CHANNEL
+  </a>
+
+  <!-- DISCLAIMER -->
+  <footer>
+    ⚠️ Risk Disclaimer: Forex trading involves significant risk. Past performance is not indicative of future results. Trade only with capital you can afford to lose. This channel is for educational purposes.
+  </footer>
+
+</div>
+
+</body>
+</html>
